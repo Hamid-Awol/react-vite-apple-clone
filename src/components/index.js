@@ -1,0 +1,9 @@
+export { default as Header } from './Header/Header';
+export { default as Alert } from './Alert/Alert';
+export { default as SectionOne } from './SectionOne/SectionOne';
+export { default as SectionTwo } from './SectionTwo/SectionTwo';
+export { default as SectionThree } from './SectionThree/SectionThree';
+export { default as SectionFour } from './SectionFour/SectionFour';
+export { default as SectionFive } from './SectionFive/SectionFive';
+export { default as SectionSix } from './SectionSix/SectionSix';
+export { default as Footer } from './Footer/Footer';
