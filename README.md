@@ -1,16 +1,52 @@
-# React + Vite
+# 🍎 Apple.com Homepage Replica - React Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📋 Project Overview
 
-Currently, two official plugins are available:
+This is a responsive replica of Apple.com's homepage built with **React (Functional Components)** and **CSS Modules**. The project recreates the visual design of Apple's 2020 website layout, including the navigation bar, product sections, and footer with mobile-responsive features.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 👨‍💻 Author
 
-## React Compiler
+**Hamid Awol**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🚀 Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Technology | Purpose |
+|------------|---------|
+| React 18 | Frontend library for building UI components |
+| Vite | Build tool and development server |
+| CSS Modules | Scoped and modular CSS for each component |
+| Bootstrap 4 | Grid system and responsive utilities |
+| jQuery | Bootstrap dependencies for navbar functionality |
+| Font Awesome | Icons (search, cart, arrows) |
+| React Router DOM | Navigation between pages |
+
+
+---
+
+## 🎯 Features
+
+### ✅ Desktop Features
+- Fixed navigation bar with Apple logo and menu links
+- Hero sections for Apple products (iPad Pro, MacBook Air, iPhone 11 Pro, etc.)
+- Apple TV+ and Watch promotional sections
+- Apple Arcade and Apple Card sections
+- Comprehensive footer with organized links
+
+### ✅ Mobile Responsive Features
+- **Hamburger menu** that slides in from the left on mobile devices
+- **Accordion-style footer** - sections collapse/expand on click
+- Responsive images that switch between desktop and mobile versions
+- Touch-friendly button sizes for mobile interaction
+
+### ✅ Interactive Elements
+- Hover effects on navigation links
+- Scroll effect on navbar (background becomes darker)
+- Mobile menu opens/closes with smooth animation
+- Footer sections toggle open/close on mobile
+
+
+
+
+
